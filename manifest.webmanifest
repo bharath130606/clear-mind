@@ -1,0 +1,15 @@
+{
+  "id": "./",
+  "name": "Clear Mind",
+  "short_name": "Clear Mind",
+  "description": "Sort through thoughts and compare predictions with real outcomes.",
+  "display": "standalone",
+  "background_color": "#f8faf9",
+  "theme_color": "#ffffff",
+  "start_url": "./",
+  "scope": "./",
+  "icons": [
+    {"src": "./icons/192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "./icons/512.png", "sizes": "512x512", "type": "image/png"}
+  ]
+}
